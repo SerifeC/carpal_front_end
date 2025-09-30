@@ -1,0 +1,68 @@
+name: cts_app_flutter
+description: "Karpal Tünel Sendromu Uzaktan Teşhis Uygulaması"
+publish_to: 'none'
+
+version: 1.0.0+1
+
+environment:
+  sdk: '>=3.0.0 <4.0.0'
+
+dependencies:
+  flutter:
+    sdk: flutter
+  
+  # UI & Navigation
+  cupertino_icons: ^1.0.2
+  go_router: ^12.1.3
+  
+  # State Management
+  provider: ^6.1.1
+  
+  # Firebase
+  firebase_core: ^2.24.2
+  firebase_auth: ^4.15.3
+  cloud_firestore: ^4.13.6
+  firebase_storage: ^11.5.6
+  
+  # Camera & Media
+  camera: ^0.11.0+2
+  permission_handler: ^12.0.1
+  video_player: ^2.8.1
+  
+  # MediaPipe & AI - Geçici olarak kaldırıldı (namespace hatası)
+  # google_mlkit_pose_detection: ^0.6.0
+  # google_mlkit_selfie_segmentation: ^0.3.0
+  # google_mlkit_face_detection: ^0.6.0
+  
+  # UI Components
+  flutter_svg: ^2.0.9
+  cached_network_image: ^3.3.0
+  
+  # Utils
+  shared_preferences: ^2.2.2
+  path_provider: ^2.1.2
+
+dev_dependencies:
+  flutter_test:
+    sdk: flutter
+  flutter_lints: ^3.0.0
+
+flutter:
+  uses-material-design: true
+  
+  assets:
+    - assets/images/
+    - assets/icons/
+    - assets/bolgeler_hafif/
+    - assets/bolgeler_normal/
+    - assets/bolgeler_orta/
+    - assets/bolgeler_siddetli/
+    - assets/model/
+  
+  fonts:
+    - family: AlBayan
+      fonts:
+        - asset: assets/fonts/AlBayan.ttf
+        - asset: assets/fonts/AlBayan-Bold.ttf
+          weight: 700
+  

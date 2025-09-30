@@ -1,0 +1,32 @@
+{
+  "type": "service_account",
+  "project_id": "applicationcarpallast",
+  "project_info": {
+    "project_number": "230447916914",
+    "firebase_url": "https://applicationcarpallast-default-rtdb.firebaseio.com",
+    "project_id": "applicationcarpallast",
+    "storage_bucket": "applicationcarpallast.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:230447916914:android:444f62641b4306e186dfeb",
+        "android_client_info": {
+          "package_name": "com.celikbas.applicationcarpallast"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyA-ufnvwy4KXUf7eboU3WrY3kzznyfRa8M"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
